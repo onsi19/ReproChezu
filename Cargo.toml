@@ -5,7 +5,7 @@ edition = "2021"
 
 [[bin]]
 name = "llmdo_reprochezu"
-path = "deepseek_rust_20261218_a69ef4.rs"
+path = "src/main.rs"
 
 [dependencies]
 eframe = "0.29"

@@ -13,7 +13,6 @@ use std::sync::mpsc::{self, Receiver};
 use std::sync::Arc;
 use std::time::{Duration, Instant};
 
-#[path = "src/importer.rs"]
 mod importer;
 
 #[derive(Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]

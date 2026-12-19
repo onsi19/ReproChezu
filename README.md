@@ -1,10 +1,10 @@
-ï»¿# llmdo ReproChezu
+# llmdo ReproChezu
 
-Reproductor de mÃºsica de escritorio hecho en **Rust** con `eframe/egui` y `rodio`.
+Reproductor de música de escritorio hecho en **Rust** con `eframe/egui` y `rodio`.
 
 ## Funciones
 - Abrir archivos de audio (mp3, flac, wav, ogg, m4a, aac)
-- Lista de reproducciÃ³n
+- Lista de reproducción
 - Play / Pause / Stop / Anterior / Siguiente
 - Control de volumen
 - Barra de progreso
@@ -25,12 +25,12 @@ cargo build --release
 El binario queda en `target/release/llmdo_reprochezu.exe`.
 
 ## Estructura
-- `deepseek_rust_20261218_a69ef4.rs` â€” cÃ³digo fuente principal
-- `Cargo.toml` â€” dependencias y configuraciÃ³n del binario
-- `dist/` â€” binario precompilado (opcional)
+- `src/main.rs` — código fuente principal
+- `Cargo.toml` — dependencias y configuración del binario
+- `dist/` — binario precompilado (opcional)
 
 ## Seguridad / listo para GitHub
-- No incluye claves API, tokens ni contraseÃ±as.
+- No incluye claves API, tokens ni contraseñas.
 - No incluye base de datos ni credenciales.
 - `.gitignore` excluye `target/` y `downloads/`.
 - Revisa dependencias antes de publicar: `cargo audit` (opcional).
